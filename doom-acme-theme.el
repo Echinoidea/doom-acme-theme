@@ -1,4 +1,4 @@
-;;; doom-acme-theme.el --- Doom Emacs theme inspired by Acme editor -*- lexical-binding: t; no-byte-compile: t; -*-
+;;; doom-acme-theme.el --- Doom Emacs theme inspired by Acme -*- lexical-binding: t; no-byte-compile: t; -*-
 ;;
 ;; Author: Echinoidea
 ;; Maintainer: Echinoidea
